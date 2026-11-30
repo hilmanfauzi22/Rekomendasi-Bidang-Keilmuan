@@ -25,12 +25,12 @@ Repositori ini adalah kode pendukung artikel:
 
 ## Cara menjalankan
 
-Prasyarat: Python 3.10 atau lebih baru [sesuaikan dengan versi yang Anda pakai].
+Prasyarat: Python 3.13.5 atau lebih baru.
 
 ```bash
 # 1. Salin repositori
-git clone https://github.com/[USERNAME]/[NAMA-REPO].git
-cd [NAMA-REPO]
+git clone https://github.com/hilmanfauzi22/Rekomendasi-Bidang-Keilmuan.git
+cd Rekomendasi-Bidang-Keilmuan
 
 # 2. (Disarankan) buat lingkungan virtual
 python -m venv venv
@@ -77,5 +77,5 @@ Kode ini dirilis dengan lisensi MIT. Lihat berkas LICENSE.
 
 ## Kontak
 
-Penulis korespondensi: [nama dan surel]
+Penulis korespondensi: Andi Nur Rachman (andi.rachman@unsil.ac.id)
 Program Studi Sistem Informasi, Fakultas Teknik, Universitas Siliwangi.
