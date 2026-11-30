@@ -5,8 +5,8 @@ Prototipe sistem rekomendasi bidang keilmuan yang mencocokkan teks minat siswa d
 
 Repositori ini adalah kode pendukung artikel:
 
-> H. Fauzi, R. N. Shofa, dan A. N. Rachman, "Sistem Rekomendasi Bidang Keilmuan Berdasarkan Minat Siswa
-> Menggunakan TF-IDF dan Cosine Similarity," [nama jurnal, tahun, DOI — diisi setelah terbit].
+> H. Fauzi, A. N. Rachman, dan R. N. Shofa, "Sistem Rekomendasi Bidang Keilmuan Berdasarkan Minat Siswa
+> Menggunakan TF-IDF dan Cosine Similarity,".
 
 ## Catatan penting
 
