@@ -73,7 +73,7 @@ Angka tersebut menyatakan kesesuaian fungsi dengan skenario, bukan akurasi penju
 
 ## Lisensi
 
-[Pilih lisensi, misalnya MIT atau CC BY 4.0, lalu tambahkan berkas LICENSE.]
+Kode ini dirilis dengan lisensi MIT. Lihat berkas LICENSE.
 
 ## Kontak
 
